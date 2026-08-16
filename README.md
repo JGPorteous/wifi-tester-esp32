@@ -4,6 +4,10 @@ Touchscreen WiFi tester for the **E32R28T** board — an ESP32-WROOM-32 with a
 2.8" ILI9341 TFT and resistive touch (XPT2046-compatible), commonly sold as
 **ESP32-2432S028R** / "Cheap Yellow Display" (CYD).
 
+<p align="center">
+  <img src="docs/Picture.png" alt="WiFi Tester running on the device" width="480">
+</p>
+
 ## Features
 
 - **Home screen** with a touch button per mode:
@@ -32,10 +36,11 @@ Touchscreen WiFi tester for the **E32R28T** board — an ESP32-WROOM-32 with a
 - Header on every screen shows a small logo (`images/zs6jgp.jpeg`) and
   callsign `ZS6JGP`.
 
-## Screenshots
+## Screen mockups
 
-Rendered from the exact coordinates/colors used in `src/ui.cpp` (not
-camera captures — see `tools/gen_mockups.py`).
+The photo above is the real device; these are rendered illustrations of
+each screen, built from the exact coordinates/colors used in `src/ui.cpp`
+(see `tools/gen_mockups.py`) rather than camera captures.
 
 | Home | Scan Results |
 |:---:|:---:|
