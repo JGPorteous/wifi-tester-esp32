@@ -32,7 +32,9 @@ static void initStatusLed() {
 }
 
 void setStatusLed(bool r, bool g, bool b) {
-  digitalWrite(PIN_LED_RED, r ? LOW : HIGH);
+  // Mixed polarity on this board's RGB LED: Red is active-HIGH, Green and
+  // Blue are active-LOW.
+  digitalWrite(PIN_LED_RED, r ? HIGH : LOW);
   digitalWrite(PIN_LED_GREEN, g ? LOW : HIGH);
   digitalWrite(PIN_LED_BLUE, b ? LOW : HIGH);
 }

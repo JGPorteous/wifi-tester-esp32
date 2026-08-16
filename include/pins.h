@@ -1,7 +1,8 @@
 #pragma once
 
-// On-board RGB status LED on the ESP32-2432S028R ("E32R28T") board.
-// Active LOW (each channel is on when the pin is driven LOW).
+// On-board RGB status LED on the ESP32-2432S028R ("E32R28T") board,
+// mounted on the back of the PCB. Mixed polarity: Red is active-HIGH,
+// Green/Blue are active-LOW (see setStatusLed() in src/ui.cpp).
 #define PIN_LED_RED   4
 #define PIN_LED_GREEN 16
 #define PIN_LED_BLUE  17
