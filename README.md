@@ -25,10 +25,25 @@ Touchscreen WiFi tester for the **E32R28T** board — an ESP32-WROOM-32 with a
     - Ping `8.8.8.8`
     - Resolve `google.com` via DNS
     - HTTP GET `http://example.com/`
+    - **Retest** button reruns the whole suite against the still-connected
+      network without reconnecting.
 - Onboard RGB status LED: blue while scanning, yellow while connecting,
   green when all tests pass, red on failure/error.
 - Header on every screen shows a small logo (`images/zs6jgp.jpeg`) and
   callsign `ZS6JGP`.
+
+## Screenshots
+
+Rendered from the exact coordinates/colors used in `src/ui.cpp` (not
+camera captures — see `tools/gen_mockups.py`).
+
+| Home | Scan Results |
+|:---:|:---:|
+| ![Home screen](docs/screenshots/home.png) | ![Scan results](docs/screenshots/scan_results.png) |
+
+| Network Detail | Test Results |
+|:---:|:---:|
+| ![Network detail](docs/screenshots/network_detail.png) | ![Test results](docs/screenshots/test_results.png) |
 
 ## Build & flash
 
@@ -117,11 +132,13 @@ include/pins.h             Display/touch/LED pin definitions
 src/main.cpp               App state machine
 src/ui.h / ui.cpp           Display init, screen drawing, button layout
 src/touch.h / touch.cpp     Touch controller driver + calibration
-src/wifi_scan.h/.cpp        Network scanning (async + blocking variants)
+src/wifi_scan.h/.cpp        Async network scanning
 src/net_actions.h/.cpp      Connect + individual network tests
 src/icon_zs6jgp.h           Auto-generated header logo (RGB565 raw array)
 images/zs6jgp.jpeg          Source image for the header logo
 tools/gen_icon.py           Regenerates icon_zs6jgp.h from images/zs6jgp.jpeg
+tools/gen_mockups.py        Regenerates docs/screenshots/*.png
+docs/screenshots/           README screenshot images
 ```
 
 ## Changing the logo/callsign
